@@ -14,7 +14,7 @@ Method used for receiving of a pseudo-random move.
 Method for creation of a point in correct format to check its validity.
 
  * **Parameters:** `currentPosition` — 
- * **Returns:** 
+ * **Returns:** FieldPoint in correct format.
 
 ## `@Override public OpponentType getType()`
 
